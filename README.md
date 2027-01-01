@@ -8,8 +8,8 @@ App and game localization · Translation, machine translation post-editing (MTPE
 
 | 项目 | 用途 | 获取 |
 | --- | --- | --- |
-| [Window Shelf](https://github.com/Zhy54/window-shelf) | 竖排任务栏替代方案，提供类似竖向标签页与侧边栏的体验<br>A vertical taskbar alternative that feels like a browser sidebar with vertical tabs | [下载](https://github.com/Zhy54/window-shelf/releases/latest) |
-| [DeckZ](https://github.com/Zhy54/DeckZ) | 开始菜单的自定义增强替代方案<br>A more customizable alternative to the Windows Start menu | [下载](https://github.com/Zhy54/DeckZ/releases/latest) |
+| [Side Taskbar](https://github.com/Zhy54/Side.Taskbar)<br>[Window Shelf（已归档）](https://github.com/Zhy54/window-shelf) | 竖排任务栏替代方案，提供类似竖向标签页与侧边栏的体验<br>A vertical taskbar alternative that feels like a browser sidebar with vertical tabs | [下载](https://github.com/Zhy54/Side.Taskbar/releases/latest) |
+| [Tabbed Start](https://github.com/Zhy54/Tabbed.Start)<br>[DeckZ（已归档）](https://github.com/Zhy54/DeckZ) | 开始菜单的自定义增强替代方案<br>A more customizable alternative to the Windows Start menu | [下载](https://github.com/Zhy54/Tabbed.Start/releases/latest) |
 | [L10n Review · 译阅与对页](https://github.com/Zhy54/L10n-review) | 对个人与个人的 AI 助手友好的本地化协作平台<br>A localization workspace where individuals can collaborate with their AI assistants | [下载](https://github.com/Zhy54/L10n-review/releases/latest) |
 | [Codex 对话余量监视器](https://github.com/Zhy54/codex-conversation-monitor) | 按项目查看对话的上下文余量和压缩记录，判断何时交接<br>Check remaining context and compaction history by project to decide when to hand off a Codex conversation | [预览版](https://github.com/Zhy54/codex-conversation-monitor/releases) |
 | [抖音作品归档助手](https://github.com/Zhy54/douyin-local-archive) | 批量下载抖音视频、图集和文章，按作者和发布日期归档<br>Download Douyin videos, photo sets, and articles in batches and organize them by author and date | [安装](https://github.com/Zhy54/douyin-local-archive/releases/latest/download/douyin-local-archive.user.js) |
